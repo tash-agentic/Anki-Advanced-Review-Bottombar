@@ -1,6 +1,6 @@
 # Architecture & Subsystem Invariants (`Anki-Advanced-Review-Bottombar`)
 
-Deep technical reference for `tashhhhhh/Anki-Advanced-Review-Bottombar`. Loaded on demand via `AGENTS.md`.
+Deep technical reference for `tash-agentic/Anki-Advanced-Review-Bottombar`. Loaded on demand via `AGENTS.md`.
 
 ## 1. Repository Boundaries
 - Document domain-specific architectural constraints, invariants, and subsystem file maps here instead of bloating `AGENTS.md` beyond `150` lines.

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-An Anki add-on to customize different parts of Anki flashcards app. (`tashhhhhh/Anki-Advanced-Review-Bottombar`). Default branch: **`master`**.
+An Anki add-on to customize different parts of Anki flashcards app. (`tash-agentic/Anki-Advanced-Review-Bottombar`). Default branch: **`master`**.
 
 ## Commands
 
